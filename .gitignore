@@ -17,3 +17,12 @@ npm-debug.log*
 # OS
 .DS_Store
 Thumbs.db
+
+# Application Android : artefacts de build et outils téléchargés
+android/build/
+android/tools/*.jar
+android/keystore/
+android/test-jvm/target/
+android/test-jvm/src/main/
+android/dist/*.idsig
+android/test-jvm/src/test/resources/com/android/tools/test_config.properties

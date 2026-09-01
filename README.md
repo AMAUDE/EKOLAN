@@ -18,6 +18,17 @@ Pour afficher le site via un lien public :
 
 Sur cette version en ligne, la page d’accueil et la carte s’affichent ; l’inscription et la connexion (API) ne fonctionnent pas car GitHub Pages ne fait que servir des fichiers statiques.
 
+## Application mobile de collecte (Android)
+
+Le dossier [`android/`](android/) contient **EKOLAN Collecte**, une APK légère
+(≈ 80 Ko) de collecte d'information géographique sur le terrain : position GPS,
+formulaire d'attributs personnalisable depuis le téléphone, photo, stockage
+local hors connexion et export **GeoJSON / CSV** réutilisable dans QGIS ou dans
+la carte de ce dépôt.
+
+* APK prête à installer : `android/dist/EKOLAN-Collecte-1.0.apk`
+* Mode d'emploi, installation et reconstruction : [`android/README.md`](android/README.md)
+
 ## Contenu
 
 - **Page d'accueil** (`index.html`) : fond animé (orbes en dégradé, grille, bruit), titre et bouton vers la carte.
